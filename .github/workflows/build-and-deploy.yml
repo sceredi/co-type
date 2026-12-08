@@ -122,7 +122,7 @@ jobs:
       - name: Generate docs
         run: gomarkdoc --output docs/index.md ./broker/... ./client/... ./common/... ./server/...
       - name: Deploy to GitHub Pages
-        uses: crazy-max/ghaction-github-pages@v5.0.0
+        uses: crazy-max/ghaction-github-pages@v5.1.0
         with:
           target_branch: gh-pages
           build_dir: docs/
